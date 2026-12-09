@@ -1,0 +1,11 @@
+# SignBridge AI — Member 03 (AI & ML) Dependencies
+# Verified local environment: Python 3.14.6 (compatible with Python >= 3.11)
+numpy>=2.0,<3.0
+scipy>=1.13,<2.0
+scikit-learn>=1.5,<2.0
+joblib>=1.4,<2.0
+pandas>=2.2,<4.0
+pyserial>=3.5,<4.0
+pytest>=8.0,<10.0
+psutil>=7,<8
+pillow>=12,<13

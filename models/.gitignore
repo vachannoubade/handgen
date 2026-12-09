@@ -1,0 +1,8 @@
+simulated/
+genuine/
+!genuine/.gitkeep
+.last_event_id.json
+*.tmp
+*.joblib
+.registry.lock
+.pending-*/

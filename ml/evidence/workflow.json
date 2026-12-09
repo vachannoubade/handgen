@@ -1,0 +1,54 @@
+{
+  "data_source": "simulated",
+  "protocol_mode": "firmware_v1_raw",
+  "phases": [
+    {
+      "phase": "A",
+      "version": "sim_v1_3words",
+      "fit_workflow_s": 8.595979500000794,
+      "val_f1": 1.0,
+      "test_f1": 1.0,
+      "thresholds": {
+        "tau_conf": 0.62,
+        "tau_margin": 0.18
+      }
+    },
+    {
+      "phase": "B",
+      "version": "sim_v2_5words",
+      "fit_workflow_s": 0.5083480000002965,
+      "val_f1": 1.0,
+      "test_f1": 1.0,
+      "thresholds": {
+        "tau_conf": 0.62,
+        "tau_margin": 0.18
+      }
+    },
+    {
+      "phase": "C",
+      "version": "sim_v3_10words",
+      "fit_workflow_s": 0.6322473000000173,
+      "val_f1": 1.0,
+      "test_f1": 1.0,
+      "thresholds": {
+        "tau_conf": 0.62,
+        "tau_margin": 0.18
+      }
+    }
+  ],
+  "rollback_ms": 50.89399999997113,
+  "studio": {
+    "saved_trials": 1,
+    "live_output": "simulated | sim_v1_3words\n{\"session_id\":\"sess_20261205T125528Z_c7de61\",\"event_id\":1796475330699,\"gesture\":\"SIM_WORD_01\",\"confidence\":1.0,\"text\":\"[SIM] SIM_WORD_01\",\"language\":\"en-IN\",\"timestamp_ms\":13910,\"data_source\":\"simulated\",\"model_version\":\"sim_v1_3words\",\"latency_ms\":{\"feature_ms\":0.102,\"model_ms\":0.424,\"recognition_lag_ms\":418.53}}"
+  },
+  "notebook": [
+    {
+      "version": "sim_v1_3words",
+      "seconds": 5.864995999999337
+    },
+    {
+      "version": "sim_v2_3words",
+      "seconds": 1.7514635999996244
+    }
+  ]
+}

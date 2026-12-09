@@ -1,0 +1,198 @@
+{
+  "schema_version": "1.0",
+  "sign_language": "ISL",
+  "output_language": "en-IN",
+  "authority_reference": "ISLRTC Official Indian Sign Language Dictionary (https://islrtc.nic.in / DIKSHA / Sign Learn App)",
+  "verification_note": "All candidate signs are selected for single-handed (unimanual) execution in ISL. Before physical recording on 9 December, verify exact handshape, orientation, and movement against the official ISLRTC video entry.",
+  "sensor_observability_limits": {
+    "captured": ["5-finger flexion (thumb..little)", "3-axis wrist gravity/linear accel", "3-axis wrist angular velocity"],
+    "not_captured": ["second hand", "facial expressions / head nods", "body-contact location (forehead vs chin vs chest)", "finger abduction/spread without flexion change"],
+    "pilot_rule": "Run 5-trial pilot separability.py across separate pilot sessions before full recording; replace any flagged sign pair immediately."
+  },
+  "background_classes": {
+    "IDLE": {
+      "text": "",
+      "speak": false,
+      "description": "Relaxed resting hand (on table, lap, side, or neutral static hold)."
+    },
+    "OTHER": {
+      "text": "",
+      "speak": false,
+      "description": "Ordinary non-signing hand movements, posture adjustments, and inter-sign transitions."
+    }
+  },
+  "phases": {
+    "A": ["HELLO", "YES", "WATER"],
+    "B": ["HELLO", "YES", "WATER", "NO", "STOP"],
+    "C": ["HELLO", "YES", "WATER", "NO", "STOP", "THANK_YOU", "GOOD", "SORRY", "COME", "WAIT"],
+    "D": ["HELLO", "YES", "WATER", "NO", "STOP", "THANK_YOU", "GOOD", "SORRY", "COME", "WAIT", "EAT", "DRINK", "BAD", "PLEASE", "TOILET"],
+    "E": ["HELLO", "YES", "WATER", "NO", "STOP", "THANK_YOU", "GOOD", "SORRY", "COME", "WAIT", "EAT", "DRINK", "BAD", "PLEASE", "TOILET", "HOME", "PAIN", "DOCTOR", "OK", "GO"]
+  },
+  "signs": {
+    "HELLO": {
+      "text": "Hello",
+      "phase": "A",
+      "one_handed_isl": true,
+      "islrtc_lookup_term": "Hello",
+      "expected_cues": "Flat open hand raised near forehead moving slightly outward (salute/wave); low flex, upward-outward accel/gyro.",
+      "observability_flags": ["body_location_proximity", "similar_flat_flex_with_STOP"],
+      "signer_verified": false
+    },
+    "YES": {
+      "text": "Yes",
+      "phase": "A",
+      "one_handed_isl": true,
+      "islrtc_lookup_term": "Yes",
+      "expected_cues": "Closed fist nodding downward/upward at the wrist; high all-finger flex + pitch gyro oscillation.",
+      "observability_flags": ["head_nod_often_paired_check_unimanual_wrist_nod"],
+      "signer_verified": false
+    },
+    "WATER": {
+      "text": "Water",
+      "phase": "A",
+      "one_handed_isl": true,
+      "islrtc_lookup_term": "Water",
+      "expected_cues": "Three-finger/cupped handshape near mouth/chin with distinct ring/little flexion vs index/middle.",
+      "observability_flags": ["body_location_mouth_chin_not_sensed"],
+      "signer_verified": false
+    },
+    "NO": {
+      "text": "No",
+      "phase": "B",
+      "one_handed_isl": true,
+      "islrtc_lookup_term": "No",
+      "expected_cues": "Index extended (or index-thumb snap/shake) with lateral yaw wrist oscillation; sharp roll/yaw gyro.",
+      "observability_flags": ["facial_expression_headshake_not_sensed"],
+      "signer_verified": false
+    },
+    "STOP": {
+      "text": "Stop",
+      "phase": "B",
+      "one_handed_isl": true,
+      "islrtc_lookup_term": "Stop",
+      "expected_cues": "Flat open palm facing forward/outward held upright; all flex ~0, vertical palm gravity vector.",
+      "observability_flags": ["similar_flat_flex_with_HELLO_rely_on_imu"],
+      "signer_verified": false
+    },
+    "THANK_YOU": {
+      "text": "Thank you",
+      "phase": "C",
+      "one_handed_isl": true,
+      "islrtc_lookup_term": "Thank You",
+      "expected_cues": "Flat hand moving forward-downward in smooth arc from chin; all flex low + forward pitch arc.",
+      "signer_verified": false
+    },
+    "GOOD": {
+      "text": "Good",
+      "phase": "C",
+      "one_handed_isl": true,
+      "islrtc_lookup_term": "Good",
+      "expected_cues": "Thumb extended upward with fingers 2-5 curled (verify ISLRTC single-hand entry); thumb=0, index..little=1.",
+      "signer_verified": false
+    },
+    "SORRY": {
+      "text": "Sorry",
+      "phase": "C",
+      "one_handed_isl": true,
+      "islrtc_lookup_term": "Sorry",
+      "expected_cues": "Closed fist/thumb-out making circular motion on chest; high flex + continuous 2-axis circular accel/gyro.",
+      "signer_verified": false
+    },
+    "COME": {
+      "text": "Come",
+      "phase": "C",
+      "one_handed_isl": true,
+      "islrtc_lookup_term": "Come",
+      "expected_cues": "Palm-up beckoning inward curl of fingers/wrist toward body; dynamic flex increase + inward wrist pitch.",
+      "signer_verified": false
+    },
+    "WAIT": {
+      "text": "Wait",
+      "phase": "C",
+      "one_handed_isl": true,
+      "islrtc_lookup_term": "Wait",
+      "expected_cues": "Palm-up or angled open hand with gentle up-down patting oscillation; low flex + vertical z-accel rhythm.",
+      "signer_verified": false
+    },
+    "EAT": {
+      "text": "Eat",
+      "phase": "D",
+      "one_handed_isl": true,
+      "islrtc_lookup_term": "Eat",
+      "expected_cues": "Bunched fingertips meeting thumb tapped repeatedly toward mouth; mid-flex pinch + pitch taps.",
+      "signer_verified": false
+    },
+    "DRINK": {
+      "text": "Drink",
+      "phase": "D",
+      "one_handed_isl": true,
+      "islrtc_lookup_term": "Drink",
+      "expected_cues": "Curved C-hand tipping upward as if tilting a glass; mid-uniform flex + sustained wrist supination/tilt.",
+      "signer_verified": false
+    },
+    "BAD": {
+      "text": "Bad",
+      "phase": "D",
+      "one_handed_isl": true,
+      "islrtc_lookup_term": "Bad",
+      "expected_cues": "Fist with thumb turned downward or flick-outward rejection gesture (verify ISLRTC entry); inverted gravity vector.",
+      "signer_verified": false
+    },
+    "PLEASE": {
+      "text": "Please",
+      "phase": "D",
+      "one_handed_isl": true,
+      "islrtc_lookup_term": "Please",
+      "expected_cues": "Open flat hand rubbing/moving gently in vertical plane; check overlap against THANK_YOU via separability.py.",
+      "signer_verified": false
+    },
+    "TOILET": {
+      "text": "Washroom",
+      "phase": "D",
+      "one_handed_isl": true,
+      "islrtc_lookup_term": "Toilet",
+      "expected_cues": "Extended little finger ('I' handshape) held upright with slight shake; little=0, thumb..ring=1.",
+      "signer_verified": false
+    },
+    "HOME": {
+      "text": "Home",
+      "phase": "E",
+      "one_handed_isl": true,
+      "islrtc_lookup_term": "Home",
+      "expected_cues": "Verify unimanual ISLRTC variant before use (replace if bimanual roof sign is preferred).",
+      "signer_verified": false
+    },
+    "PAIN": {
+      "text": "Pain",
+      "phase": "E",
+      "one_handed_isl": true,
+      "islrtc_lookup_term": "Pain",
+      "expected_cues": "Hand shake/twist expressing ache/discomfort; rapid forearm pronation-supination roll gyro.",
+      "signer_verified": false
+    },
+    "DOCTOR": {
+      "text": "Doctor",
+      "phase": "E",
+      "one_handed_isl": true,
+      "islrtc_lookup_term": "Doctor",
+      "expected_cues": "Verify ISLRTC wrist-pulse vs single-hand variant before Phase E recording.",
+      "signer_verified": false
+    },
+    "OK": {
+      "text": "Okay",
+      "phase": "E",
+      "one_handed_isl": true,
+      "islrtc_lookup_term": "Okay",
+      "expected_cues": "Thumb-index ring pinch with middle, ring, little extended; thumb/index mid-high flex, 3-5 low flex.",
+      "signer_verified": false
+    },
+    "GO": {
+      "text": "Go",
+      "phase": "E",
+      "one_handed_isl": true,
+      "islrtc_lookup_term": "Go",
+      "expected_cues": "Index/open hand sweeping decisively outward away from body; outward horizontal acceleration.",
+      "signer_verified": false
+    }
+  }
+}

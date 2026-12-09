@@ -1,0 +1,9 @@
+simulated/
+calibration/
+processed/
+raw/
+!raw/.gitkeep
+*.tmp
+*.raw.jsonl
+consent_log.json
+raw/*/consent_private*

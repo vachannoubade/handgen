@@ -1,0 +1,23 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Local signing key & runtime artifacts
+ml/.local-signing-key
+ml/wheelhouse/
+models/.last_event_id.json
+models/simulated/
+models/genuine/
+data/simulated/
+data/calibration/
+data/raw/
+data/processed/
+*.tmp

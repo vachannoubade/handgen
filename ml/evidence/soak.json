@@ -1,0 +1,73 @@
+{
+  "protocol_mode": "firmware_v1_raw",
+  "elapsed_s": 600.0003647000003,
+  "scheduled_frames": 30000,
+  "received_frames": 30031,
+  "control_frames": 1,
+  "parsed_sensor_frames": 29970,
+  "malformed_frames": 60,
+  "duplicate_frames": 30,
+  "rejected_rewind_frames": 6,
+  "out_of_order_frames": 4,
+  "unconfirmed_rewind_frames": 2,
+  "unique_accepted_samples": 29934,
+  "missing_sequence_numbers": 64,
+  "status_injected": 1,
+  "duplicates_injected": 30,
+  "scheduled_hz": 49.99996960835178,
+  "accepted_hz": 49.88996967521341,
+  "late_by_one_period": 1,
+  "events": 100,
+  "expected_holds": 100,
+  "recovery_s": [
+    1.88,
+    1.88,
+    1.86
+  ],
+  "max_buffer": 81,
+  "hops": 2972,
+  "cpu_percent": 1.75,
+  "feature_ms": [
+    0.116,
+    0.382,
+    0.5816099999999996
+  ],
+  "model_ms": [
+    0.487,
+    2.6529,
+    3.160829999999999
+  ],
+  "compute_ms": [
+    0.6114999999999999,
+    3.00045,
+    3.5868700000000002
+  ],
+  "rss_bytes": [
+    179716096,
+    179720192,
+    179699712,
+    179695616,
+    179662848,
+    179662848,
+    179798016,
+    179798016,
+    179789824,
+    179789824,
+    179789824,
+    179822592
+  ],
+  "buffer_stats": {
+    "ok": 29934,
+    "unconfirmed_rewind": 2,
+    "backwards_timestamp": 6,
+    "timestamp_reset": 2,
+    "gap_reset": 0,
+    "duplicate_sequence": 30,
+    "out_of_order_sequence": 6,
+    "sequence_gaps": 61,
+    "missing_packets": 64,
+    "sequence_reset": 2,
+    "sequence_wraparound": 0,
+    "timestamp_wraparound": 0
+  }
+}

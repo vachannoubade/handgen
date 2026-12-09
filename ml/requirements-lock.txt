@@ -1,0 +1,25 @@
+# SignBridge AI — Member 03 Pinned Dependency Lock (Windows x64, Python 3.14.6)
+# Generated from verified offline runtime environment on 2026-12-05.
+# Offline wheel-cache creation (when online prior to venue):
+#   pip download -r ml/requirements-lock.txt -d ml/wheelhouse
+# Offline install (at venue without internet):
+#   pip install --no-index --find-links ml/wheelhouse -r ml/requirements-lock.txt
+joblib==1.5.3
+numpy==2.5.2
+pandas==3.0.5
+pillow==12.3.0
+psutil==7.2.2
+pyserial==3.5
+pytest==9.1.1
+scikit-learn==1.9.0
+scipy==1.18.1
+colorama==0.4.6
+iniconfig==2.3.0
+narwhals==2.25.0
+packaging==26.3
+pluggy==1.6.0
+pygments==2.21.0
+python-dateutil==2.9.0.post0
+six==1.17.0
+threadpoolctl==3.6.0
+tzdata==2026.3
